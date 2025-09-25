@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Assistência</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="welcome-screen" class="welcome-screen">
+        <div class="welcome-content">
+            <h1>Bem-vindo! 😊</h1>
+            <p>Prepare-se para uma dose de conhecimento aleatório.</p>
+            <button id="start-chat-button" class="action-button">Começar</button>
+        </div>
+    </div>
+
+    <div id="chat-container" class="chat-container hidden">
+        <h1>Chat de Curiosidades 😎</h1>
+
+        <div id="conversation-display" class="conversation-display">
+            </div>
+
+        <div id="choices-area" class="choices-area">
+            </div>
+
+        <div class="controls">
+            <button id="restart-button" class="action-button">Reiniciar Conversa</button>
+        </div>
+
+        <div id="message-box" class="modal">
+            <div class="modal-content">
+                <p id="message-text"></p>
+                <button id="close-message-btn" class="action-button">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
